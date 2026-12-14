@@ -3,67 +3,128 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>stick it</title>
+    <title>Stick It - Note Tracker</title>
+    <link rel="stylesheet" href="./assets/CSS/app.css" />
   </head>
   <body>
     <header>
-      <img
-        src="./assets/images/main-logo.svg"
-        alt=" this is the logo page "
-        style="width: 80px"
-      />
-      <h1>stick it</h1>
+      <div class="logo-area">
+        <img
+          src="https://placehold.co/42x42/facc15/0f172a?text=S"
+          alt="Stick It Logo"
+        />
+        <h1>Stick It</h1>
+      </div>
+
+      <nav>
+        <a href="#feature">Feature</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#username">User Name</a>
+        <a href="#profile">Profile</a>
+      </nav>
     </header>
+
     <main>
-      <div>
-        <section
-          style="
-            border: 3px rebeccapurple double;
-            border-radius: 10px 0 50px;
-            background-image: url(./assets/images/notion.webp);
-            background-size: contain;
-            color: rgb(251, 255, 0);
-          "
-        >
-          <h2>note title</h2>
-          <p>note discription</p>
-          <p
-            style="
-              font-style: italic;
-              text-decoration: line-through rgb(0, 183, 255) solid;
-            "
-          >
-            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Facilis
-            pariatur ducimus quibusdam voluptas sequi laborum eum architecto
-            quis consequatur ab ut fugiat, iure perspiciatis, sapiente odio
-            veritatis esse inventore neque. created :12-12-2026
-          </p>
-        </section>
-      </div>
-      <div>
+      <article class="card">
+        <img
+          src="https://placehold.co/320x170/fef08a/1e293b?text=Project+Ideas"
+          alt="Project Ideas Note"
+        />
+        <h2>Project Ideas</h2>
         <p>
-          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Pariatur
-          eligendi ex aut et perferendis quo eius quibusdam, veniam
-          exercitationem sed provident minus culpa facere aliquid explicabo
-          ducimus quae illum? Voluptates?Lorem, ipsum dolor sit amet consectetur
-          adipisicing elit. Temporibus dolor distinctio placeat maxime
-          perspiciatis et. Recusandae impedit voluptate expedita ex, maxime
-          architecto ullam quod quos iusto inventore neque totam dolore?Lorem
-          ipsum dolor sit amet consectetur adipisicing elit. Animi provident
-          tenetur perspiciatis, nobis hic, molestiae at porro repudiandae
-          nostrum iure eum minus quam non. In totam eius quam repudiandae
-          perspiciatis?
+          Brainstorming list for upcoming web development builds, layout
+          wireframes, and color palette references.
         </p>
-        <p></p>
-        <p></p>
-      </div>
+        <div class="card-actions">
+          <button type="button" class="btn-edit">Edit</button>
+          <button type="button" class="btn-delete">Delete</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <img
+          src="https://placehold.co/320x170/dbeafe/1e293b?text=Meeting+Notes"
+          alt="Meeting Notes"
+        />
+        <h2>Weekly Sync</h2>
+        <p>
+          Summary of Monday team tasks, deadline checkpoints, and action items
+          assigned for the current sprint.
+        </p>
+        <div class="card-actions">
+          <button type="button" class="btn-edit">Edit</button>
+          <button type="button" class="btn-delete">Delete</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <img
+          src="https://placehold.co/320x170/dcfce7/1e293b?text=Grocery+List"
+          alt="Grocery List"
+        />
+        <h2>Grocery List</h2>
+        <p>
+          Essentials to pick up after work: coffee beans, rolled oats, fresh
+          vegetables, olive oil, and sparkling water.
+        </p>
+        <div class="card-actions">
+          <button type="button" class="btn-edit">Edit</button>
+          <button type="button" class="btn-delete">Delete</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <img
+          src="https://placehold.co/320x170/ffe4e6/1e293b?text=Reading+List"
+          alt="Reading List"
+        />
+        <h2>Books to Read</h2>
+        <p>
+          Chapters to finish this month covering clean code practices, interface
+          design, and system architecture.
+        </p>
+        <div class="card-actions">
+          <button type="button" class="btn-edit">Edit</button>
+          <button type="button" class="btn-delete">Delete</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <img
+          src="https://placehold.co/320x170/ede9fe/1e293b?text=Workout+Plan"
+          alt="Workout Plan"
+        />
+        <h2>Workout Routine</h2>
+        <p>
+          Three-day split schedule focusing on compound lifts, mobility warmups,
+          and Friday cardio sessions.
+        </p>
+        <div class="card-actions">
+          <button type="button" class="btn-edit">Edit</button>
+          <button type="button" class="btn-delete">Delete</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <img
+          src="https://placehold.co/320x170/ffedd5/1e293b?text=Travel+Checklist"
+          alt="Travel Checklist"
+        />
+        <h2>Weekend Trip</h2>
+        <p>
+          Packing checklist including chargers, travel documents, comfortable
+          walking shoes, and a light jacket.
+        </p>
+        <div class="card-actions">
+          <button type="button" class="btn-edit">Edit</button>
+          <button type="button" class="btn-delete">Delete</button>
+        </div>
+      </article>
     </main>
-    <br />
-    <br />
-    <footer>
-      <a href="#" style="text-decoration: none">google</a>
-      <p>&copy; ;copyright 2026 . all rights reserved</p>
-      <p>&reg;</p>
+    <footer class="footer">
+      <h3>cpoyRights is reserved to bakhit ashraf</h3>
     </footer>
   </body>
 </html>
